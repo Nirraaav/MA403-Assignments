@@ -1,8 +1,7 @@
-# MA403 (Real Analysis) Assignments
+# MA 403: Real Analysis
 
-This repository contains the assignments for the **MA403 (Real Analysis)** course, taught by **Prof. Santanu Dey**.
+My assignment solutions for MA 403 at IIT Bombay, Autumn 2024, taught by Prof. Santanu Dey.
 
-## Table of Contents
+Browse the files at https://nirraaav.github.io/MA403-Assignments/.
 
-- [Assignment 1](./Assignment-1)
-- [Assignment 2](./Assignment-2)
+`Assignment-1/` and `Assignment-2/` each have my solutions as a PDF, with the LaTeX source.
